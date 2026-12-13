@@ -1,0 +1,15 @@
+Voces de GAS STATION LIFE (generadas con ElevenLabs, modelo eleven_v4)
+
+ar_hombre     -> voz masculina, acento argentino (Juanchiofamerica)
+ar_mujer      -> voz femenina, acento argentino (Azul Maria)
+neutro_hombre -> voz masculina, español neutro (Mateo Ferrer)
+neutro_mujer  -> voz femenina, español neutro (Jenny)
+
+Archivos en cada carpeta:
+super_10 / super_20 / super_30 / super_40   -> pide 10/20/30/40 litros de Nafta Super
+diesel_10 / diesel_20 / diesel_30 / diesel_40 -> pide 10/20/30/40 litros de Diesel Premium
+super_lleno / diesel_lleno -> pide llenar el tanque
+gracias -> agradece al irse
+cobrar  -> cliente de la tienda pide que le cobren
+
+Nota: generadas con el plan gratis de ElevenLabs (uso no comercial, requiere mencionar a ElevenLabs).
