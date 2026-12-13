@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F03E3E"/><stop offset="1" stop-color="#A51111"/></linearGradient></defs>
+<rect width="256" height="256" rx="56" fill="url(#g)"/>
+<path d="M70 190V52M70 60h120M70 60l30 30M190 60v34" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M60 52l10-14 10 14z" fill="#fff"/>
+<rect x="176" y="94" width="28" height="22" rx="3" fill="#FFD43B"/>
+<rect x="104" y="128" width="96" height="62" rx="4" fill="#FFE3E3"/>
+<rect x="116" y="140" width="20" height="16" fill="#C92A2A"/><rect x="146" y="140" width="20" height="16" fill="#C92A2A"/><rect x="176" y="140" width="14" height="16" fill="#C92A2A"/>
+<rect x="138" y="166" width="26" height="24" fill="#C92A2A"/>
+<rect x="44" y="190" width="168" height="8" rx="4" fill="#fff"/>
+<text x="128" y="232" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="22" fill="#fff" text-anchor="middle">EXPANSIONES</text></svg>
