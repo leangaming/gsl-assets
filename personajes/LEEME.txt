@@ -1,0 +1,4 @@
+Personajes: Ultimate Animated Character Pack de Quaternius (licencia CC0, quaternius.com).
+Formato FBX, sin texturas externas (colores en los materiales). Escala original en centimetros.
+Animaciones (prefijo "CharacterArmature|"): Idle, Walk, Run, Walk_Carry, Run_Carry, PickUp,
+SitDown, StandUp, Victory, Defeat, Jump, Roll, Death, Punch, RecieveHit, Shoot_OneHanded, SwordSlash.
